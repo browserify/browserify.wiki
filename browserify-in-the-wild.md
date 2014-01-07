@@ -12,4 +12,4 @@ We use browserify to bundle up all the browser tests that we create ci badges fo
 
 ## [Getable](https://getable.com)
 
-Getable is a construction equipment rental management and procurement system. We use browserify (through [atomify](http://github.com/techwraith/atomify) to bundle up all of our app code for all of our apps.
+Getable is a construction equipment rental management and procurement system. We use browserify (through [atomify](http://github.com/techwraith/atomify)) to bundle up all of our app code for all of our apps.
