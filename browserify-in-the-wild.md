@@ -16,4 +16,4 @@ Getable is a construction equipment rental management and procurement system. We
 
 ## [SignForms.com](http://signforms.com)
 
-SignForms.com is a fast and easy way to get documents signed digitally. We use browserify for all of the client-side code.
+SignForms.com is a fast and easy way to get documents signed digitally. We use browserify for all of the app's client-side code.
