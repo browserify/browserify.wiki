@@ -29,3 +29,9 @@ The opening titles for [Web Directions South 2013](http://webdirections.org/wds1
 ## [Name That Blue](http://namethatblue.com/)
 
 A game where you try to guess the colour of things that have a similar hue. It uses browserify to modularise the codebase and take advantage of great old-browser & mobile shims that already exist on npm.
+
+## [Browserify Markdown Editor](http://thlorenz.github.io/browserify-markdown-editor/)
+
+[![pic](https://github.com/thlorenz/browserify-markdown-editor/raw/master/assets/small-view.png)](http://thlorenz.github.io/browserify-markdown-editor/)
+
+This fully functional interactive markdown editor also serves as a [follow along](https://github.com/thlorenz/browserify-markdown-editor/blob/master/CHANGELOG.md) tutorial on using browserify to easily build things like that.
