@@ -25,3 +25,7 @@ An in-browser code editor for making small shareable demos and applications usin
 ## [run.south.im](http://run.south.im/)
 
 The opening titles for [Web Directions South 2013](http://webdirections.org/wds13/). Browserify, [glslify](http://github.com/chrisdickinson/glslify) and other npm modules have been used in place of a framework such as [three.js](http://github.com/mrdoob/three.js/) to render the 3D animation.
+
+## [Name That Blue](http://namethatblue.com/)
+
+A game where you try to guess the colour of things that have a similar hue. It uses browserify to modularise the codebase and take advantage of great old-browser shims that already exist on npm.
