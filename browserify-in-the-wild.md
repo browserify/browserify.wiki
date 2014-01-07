@@ -35,3 +35,7 @@ A game where you try to guess the colour of things that have a similar hue. It u
 [![pic](https://github.com/thlorenz/browserify-markdown-editor/raw/master/assets/small-view.png)](http://thlorenz.github.io/browserify-markdown-editor/)
 
 This fully functional interactive markdown editor also serves as a [follow along](https://github.com/thlorenz/browserify-markdown-editor/blob/master/CHANGELOG.md) tutorial on using browserify to easily build things like that.
+
+## [YP.com](http://yp.com)
+
+YP, North America’s largest local search, media and advertising company. We use browserify to organize all our client-side codebase.
