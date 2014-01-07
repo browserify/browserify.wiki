@@ -20,4 +20,8 @@ SignForms.com is a fast and easy way to get documents signed digitally. We use b
 
 ## [RequireBin.com](http://requirebin.com)
 
-An in-browser code editor for making small shareable demos and applications using modules from NPM. 
+An in-browser code editor for making small shareable demos and applications using modules from NPM.
+
+## [run.south.im](http://run.south.im/)
+
+The opening titles for Web Directions South 2013. Browserify, [glslify](http://github.com/chrisdickinson/glslify) and other npm modules have been used in place of a framework such as [three.js](http://github.com/mrdoob/three.js/) to render the 3D animation.
