@@ -39,3 +39,7 @@ This fully functional interactive markdown editor also serves as a [follow along
 ## [YP.com](http://yp.com)
 
 YP, North America’s largest local search, media and advertising company. We use browserify to organize all our client-side codebase.
+
+## [Concurix](https://concurix.com)
+
+Concurix offers Node.js profiling and monitoring tools, the only tools that can analyze an entire Node.js application (including third party modules).  We use browserify for all of our client code, via the excellent [browserify-middleware](https://github.com/ForbesLindesay/browserify-middleware) express plugin.  
