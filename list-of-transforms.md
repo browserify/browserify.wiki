@@ -1,5 +1,7 @@
 Here is a list of browserify transforms:
 
+You should also consult the [packages on npm with the browserify-transform tag](https://npmjs.org/browse/keyword/browserify-transform).
+
 * [aliasify](https://github.com/benbria/aliasify) - remap require calls at build time.
 
 * [blissify](https://github.com/agilemd/blissify) - compile `.html` 
