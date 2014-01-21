@@ -1,5 +1,3 @@
-# Browserify Tools
-
 This page lists various tools that either use browserify or add features to it.
 
 ## Launching
