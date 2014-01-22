@@ -93,4 +93,4 @@ plugin
 * [cocoify](https://github.com/superjoe30/cocoify) - transform for
 [coco](https://github.com/satyr/coco), unfancy coffeescript
 
-* [sweeten](https://github.com/andreypopp/sweeten) - transform for loading and transforming code with [Sweet.js](http://sweetjs.org/) macros
+* [sweetify](https://github.com/andreypopp/sweetify) - transform for loading and transforming code with [Sweet.js](http://sweetjs.org/) macros
