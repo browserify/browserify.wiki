@@ -94,3 +94,5 @@ plugin
 [coco](https://github.com/satyr/coco), unfancy coffeescript
 
 * [sweetify](https://github.com/andreypopp/sweetify) - transform for loading and transforming code with [Sweet.js](http://sweetjs.org/) macros
+
+* [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
