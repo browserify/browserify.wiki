@@ -95,6 +95,6 @@ plugin
 
 * [sweetify](https://github.com/andreypopp/sweetify) - transform for loading and transforming code with [Sweet.js](http://sweetjs.org/) macros
 
-* [transfigurify](https://github.com/thlorenz/transfigurify) - configure which transforms get applied to your package via an environment variable.
+* [transfigurify](https://github.com/thlorenz/transfigurify) - configure which transforms get applied to your package via an environment variable
 
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
