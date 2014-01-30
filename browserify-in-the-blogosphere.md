@@ -54,3 +54,4 @@ This page links to blog posts and tutorials about browserify.
 ## Slides
 
 - [NPM Everywhere](http://slid.es/azer/npm)
+- [Compentized UI](http://slid.es/bradharris/modern-componentized-ui)
