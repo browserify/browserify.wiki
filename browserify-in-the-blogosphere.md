@@ -24,8 +24,11 @@ This page links to blog posts and tutorials about browserify.
 
 - [Angular And Browserify](http://ethanway.com/angular-and-browserify/)
 
+- AngularJS with Browserify [slides](http://benclinkinbeard.com/talks/2014/ng-conf/#/) and [video](http://www.youtube.com/watch?v=NTPutZ99XWY)
+
 - [Using Browserify with Express](http://learnjs.io/blog/2013/12/22/express-and-browserify/)
 
+- [How Browserify Works](http://benclinkinbeard.com/posts/how-browserify-works/)
 
 ## Not so Introductory aka Advanced
 
@@ -36,6 +39,10 @@ This page links to blog posts and tutorials about browserify.
 - [slides: JavaScript Dependencies, Modules & Browserify](http://www.slideshare.net/johannilsson/dependencies-modules-browserify) 
 
 - [Cross developing for node.js and browsers using Browserify](http://www.doboism.com/blog/2013/05/17/cross-developing-for-node-js-and-browsers-using-browserify/)
+
+- [Mocking environment variables with Browserify](http://benclinkinbeard.com/posts/mocking-environment-variables-with-browserify/)
+
+- [External bundles for faster Browserify builds](http://benclinkinbeard.com/posts/external-bundles-for-faster-browserify-builds/)
 
 ## Source maps
 
