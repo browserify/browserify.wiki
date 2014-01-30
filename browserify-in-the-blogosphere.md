@@ -50,3 +50,7 @@ This page links to blog posts and tutorials about browserify.
 ## Browserify the Enabler
 
 - [Introducing RequireBin, Browserify-CDN and npmsearch](http://maxogden.com/node-packaged-modules.html)
+
+## Slides
+
+- [NPM Everywhere](http://slid.es/azer/npm)
