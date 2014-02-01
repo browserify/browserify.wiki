@@ -99,6 +99,6 @@ plugin
 
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
 
-* [swigify](https://github.com/bodokaiser/swigify) - precompiles `include` and `extends` tags in swig templates
+* [swigify](https://github.com/bodokaiser/node-swigify) - precompiles `include` and `extends` tags in swig templates
 
-* [shortify](https://github.com/bodokaiser/shortify) - rewrites `require('./foo/../baz')` to `require('./../../foo/bar/../baz')` or however defined per options
+* [shortify](https://github.com/bodokaiser/node-shortify) - rewrites `require('./foo/../baz')` to `require('./../../foo/bar/../baz')` or however defined per options
