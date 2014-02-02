@@ -19,6 +19,8 @@ version that caches previously compiled files to optimize the compilation step
 * [coffeeify](https://github.com/jnordberg/coffeeify) - compile
 `.coffee` files to javascript automatically
 
+* [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
+
 * [cssify](https://github.com/davidguttman/cssify) - require `.css` files to add styles to the page
 
 * [deAMDify](https://github.com/jaredhanson/deamdify) - translate AMD modules
