@@ -106,3 +106,5 @@ plugin
 * [shortify](https://github.com/bodokaiser/node-shortify) - rewrites `require('./foo/../baz')` to `require('./../../foo/bar/../baz')` or however defined per options
 
 * [partialify](https://github.com/bclinkinbeard/partialify) - `require()`-able HTML, CSS, JSON and (potentially) more
+
+* [jstransformify](https://github.com/andreypopp/jstransformify) - apply source to source AST transformations and generate source maps for them
