@@ -53,6 +53,8 @@ missing dependencies for you.
 
 * [jisonify](https://github.com/schmich/jisonify) - include [Jison](https://github.com/zaach/jison) parsers in your project
 
+* [jstify](https://github.com/zertosh/jstify) - require `.jst`/`.tpl` files to precompile [Underscore](https://github.com/jashkenas/underscore) and [Lo-Dash](https://github.com/lodash/lodash) templates (with [HTML minification](https://github.com/kangax/html-minifier))
+
 * [liveify](https://github.com/quarterto/liveify) - compile livescript files to
 javascript automatically
 
