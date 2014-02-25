@@ -21,6 +21,8 @@ version that caches previously compiled files to optimize the compilation step
 
 * [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
 
+* [concatenify](https://github.com/trodrigues/concatenify) - concatenate files into a bundle
+
 * [cssify](https://github.com/davidguttman/cssify) - require `.css` files to add styles to the page
 
 * [deAMDify](https://github.com/jaredhanson/deamdify) - translate AMD modules
