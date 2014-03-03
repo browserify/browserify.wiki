@@ -41,6 +41,9 @@ environment variables (`process.env`) with plain strings.
 * [es6ify](https://github.com/thlorenz/es6ify) - compile ES6 files to
 ES5 javascript automatically
 
+* [gorillaify](https://github.com/unc0/gorillaify) - compile
+`.gs`([gorillascript](http://ckknight.github.io/gorillascript)) files to javascript automatically
+
 * [hbsfy](https://github.com/epeli/node-hbsfy) - precompile handlebars
 templates to javascript functions automatically
 
