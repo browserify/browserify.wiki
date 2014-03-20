@@ -47,3 +47,12 @@ Concurix offers Node.js profiling and monitoring tools, the only tools that can 
 ## [Courseoff](https://courseoff.com)
 
 Courseoff uses browserify for our website and mobile app development tooling! Using the same tools and modules across platforms has allowed us to iterate quicker and re-use work done on one platform for another.
+
+## [StudyNotes](http://www.apstudynotes.org)
+
+At StudyNotes, we are building beautiful and simple learning tools to empower students to accelerate their learning – i.e. to learn more effectively, in a shorter time, and with better long-term recall.
+
+Browserify makes writing code for the browser as fun and awesome as writing code for node.js! It's mad science!
+
+[![Discovery and Settlement of the New World](http://www.apstudynotes.org/images/studynotes.png)](http://www.apstudynotes.org/us-history/topics/discovery-and-settlement-of-the-new-world/)
+
