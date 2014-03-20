@@ -43,3 +43,7 @@ YP, North America’s largest local search, media and advertising company. We us
 ## [Concurix](https://concurix.com)
 
 Concurix offers Node.js profiling and monitoring tools, the only tools that can analyze an entire Node.js application (including third party modules).  We use browserify for all of our client code, via the excellent [browserify-middleware](https://github.com/ForbesLindesay/browserify-middleware) express plugin.  
+
+## [Courseoff](https://courseoff.com)
+
+Courseoff uses browserify for our website and mobile app development tooling! Using the same tools and modules across platforms has allowed us to iterate quicker and re-use work done on one platform for another.
