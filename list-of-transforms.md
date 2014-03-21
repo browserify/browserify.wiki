@@ -115,3 +115,5 @@ plugin
 * [partialify](https://github.com/bclinkinbeard/partialify) - `require()`-able HTML, CSS, JSON and (potentially) more
 
 * [jstransformify](https://github.com/andreypopp/jstransformify) - apply source to source AST transformations and generate source maps for them
+
+* [typescriptifier](https://github.com/guzart/browserify-typescriptifier) - compile typescript files to javascript
