@@ -119,3 +119,5 @@ plugin
 * [typescriptifier](https://github.com/guzart/browserify-typescriptifier) - compile typescript files to javascript
 
 * [traceurify](https://github.com/guzart/browserify-traceurify) - transform ES6 to ES5 using traceur
+
+* [stripify](https://github.com/alanshaw/stripify) - strip `console.log` lines from your code
