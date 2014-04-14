@@ -12,7 +12,7 @@ There are two main ways that people like to recompile browserify bundles automat
 - [browserify-middleware] host your bundles as middleware via express or connect
 - [sprockets-browserify] Serve node modules though Sprockets using browserify
 - [connect-browserify] provides yet another express/connect middleware for browserify which can rebuild a bundle automatically on source changes (uses watchify internally)
-- [bfydir] is like [beefy] but different: you can run *one* server to bundle multiple `*.js`-files simultaneously (via [watchify]) in a directory
+- [bfydir] is like [beefy] but different: you can run *one* server to bundle multiple `*.js`-files simultaneously (via [watchify])
 
 ### Standalone Tools
 
