@@ -60,6 +60,8 @@ missing dependencies for you.
 
 * [jstify](https://github.com/zertosh/jstify) - require `.jst`/`.tpl` files to precompile [Underscore](https://github.com/jashkenas/underscore) and [Lo-Dash](https://github.com/lodash/lodash) templates (with [HTML minification](https://github.com/kangax/html-minifier))
 
+* [browserify-compile-templates](https://github.com/robrichard/browserify-compile-templates) - require `.html` file snippets to precompile [Underscore](https://github.com/jashkenas/underscore) templates.
+
 * [liveify](https://github.com/quarterto/liveify) - compile livescript files to
 javascript automatically
 
