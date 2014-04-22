@@ -10,6 +10,8 @@ files written using [bliss](https://github.com/cstivers78/bliss)
 * [brfs](https://github.com/substack/brfs) - inline
 `fs.readFileSync()` calls with file contents
 
+* [bulkify](https://github.com/substack/bulkify) - bulk require whole directories into nested objects using globs
+
 * [cacheify](https://github.com/bockit/cacheify) - wraps around other
 transforms, caching their results to speed up bundling.
 
