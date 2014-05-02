@@ -30,6 +30,8 @@ This page links to blog posts and tutorials about browserify.
 
 - [How Browserify Works](http://benclinkinbeard.com/posts/how-browserify-works/)
 
+- [Browserify - Unix in the Browser](http://thinkingonthinking.com/unix-in-the-browser/)
+
 ## Not so Introductory aka Advanced
 
 - [Hints of RequireJS in Your Browserify Project](http://johnkpaul.com/blog/2014/01/01/promethify-hints-of-requirejs-in-browserify/)
