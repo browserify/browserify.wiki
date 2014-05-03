@@ -55,6 +55,8 @@ templates to javascript functions automatically
 * [installify](https://github.com/hughsk/installify) - automatically installs your
 missing dependencies for you.
 
+* [browserify-istanbul](https://github.com/devongovett/browserify-istanbul) - a transform for the istanbul code coverage tool
+
 * [jedify](https://github.com/tellnes/jedify) - transform po files to
 [Jed](http://slexaxton.github.io/Jed/) instances.
 
