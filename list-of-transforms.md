@@ -86,6 +86,8 @@ plugin
 * [liveify](https://github.com/quarterto/liveify) - compile livescript files to
 javascript automatically
 
+* [nunjucksify](https://github.com/rotundasoftware/nunjucksify) - precompile [nunjucks](http://mozilla.github.io/nunjucks/) templates.
+
 * [partialify](https://github.com/bclinkinbeard/partialify) - `require()`-able HTML, CSS, JSON and (potentially) more
 
 * [phantomjsify](https://github.com/twolfson/phantomjsify) - shim out node.js
