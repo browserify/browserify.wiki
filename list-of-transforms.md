@@ -130,6 +130,4 @@ hypothetical es6 with lua's return
 
 * [typescriptifier](https://github.com/guzart/browserify-typescriptifier) - compile typescript files to javascript
 
-* [unpathify](https://github.com/smallhelm/unpathify) - compress require paths for better minification i.e. require('some/long/path') => require(1)
-
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
