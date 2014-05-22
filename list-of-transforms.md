@@ -63,6 +63,8 @@ Files content is inlined using [brfs](https://github.com/substack/brfs)
 * [hbsfy](https://github.com/epeli/node-hbsfy) - precompile handlebars
 templates to javascript functions automatically
 
+* [html2js](https://github.com/featurist/html2js-browserify) - Turn crummy HTML into beautiful Javascript: `var myHtml = require('./my.html')`.
+
 * [icsify](https://github.com/maxtaco/icsify) - compile
 `.iced` IcedCoffeeScript files to javascript automatically
 
