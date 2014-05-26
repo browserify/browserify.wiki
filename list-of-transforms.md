@@ -24,6 +24,7 @@ version that caches previously compiled files to optimize the compilation step
 * [coffeeify](https://github.com/jnordberg/coffeeify) - compile
 `.coffee` files to javascript automatically
 
+* [combynify](https://github.com/chesles/combynify) - precompile [combyne](https://github.com/tbranyen/combyne) templates
 * [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
 
 * [browserify-compile-templates](https://github.com/robrichard/browserify-compile-templates) - require `.html` file snippets to precompile [Underscore](https://github.com/jashkenas/underscore) templates.
