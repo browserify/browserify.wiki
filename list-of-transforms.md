@@ -61,6 +61,8 @@ Files content is inlined using [brfs](https://github.com/substack/brfs)
 * [gorillaify](https://github.com/unc0/gorillaify) - compile
 `.gs`([gorillascript](http://ckknight.github.io/gorillascript)) files to javascript automatically
 
+* [glslify](https://github.com/chrisdickinson/glslify) - use npm modules in WebGL GLSL shaders
+
 * [hbsfy](https://github.com/epeli/node-hbsfy) - precompile handlebars
 templates to javascript functions automatically
 
