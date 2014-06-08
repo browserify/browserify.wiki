@@ -100,6 +100,8 @@ core for [PhantomJS](http://phantomjs.org/)
 
 * [pogoify](https://github.com/featurist/pogoify) - compile [pogoscript](http://pogoscript.org/) files.
 
+* [ractivate](https://github.com/jrajav/ractivate) - pre-parse [Ractive.js](http://www.ractivejs.org/) templates
+
 * [reactify](https://github.com/andreypopp/reactify) - compile JSX (superset of
 javascript used in [react](http://facebook.github.io/react/) UI library) files
 to javascript
