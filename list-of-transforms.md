@@ -24,6 +24,11 @@ version that caches previously compiled files to optimize the compilation step
 * [coffeeify](https://github.com/jnordberg/coffeeify) - compile
 `.coffee` files to javascript automatically
 
+* [coffee-reactify](https://github.com/jsdf/coffee-reactify) - compile
+`.coffee` and `.cjsx` files with CJSX (a superset of
+coffeescript used with the [react](http://facebook.github.io/react/) UI library)
+to javascript
+
 * [combynify](https://github.com/chesles/combynify) - precompile [combyne](https://github.com/tbranyen/combyne) templates
 * [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
 
