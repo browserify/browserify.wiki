@@ -81,6 +81,8 @@ missing dependencies for you.
 
 * [browserify-istanbul](https://github.com/devongovett/browserify-istanbul) - a transform for the istanbul code coverage tool
 
+* [jade2js](https://github.com/ArnaudRinquin/jade2js-browserify) - Turn crummy Jade into beautiful Javascript: `var myHtml = require('./my.jade')`.
+
 * [jedify](https://github.com/tellnes/jedify) - transform po files to
 [Jed](http://slexaxton.github.io/Jed/) instances.
 
