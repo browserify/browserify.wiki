@@ -73,8 +73,9 @@ templates to javascript functions automatically
 
 * [html2js](https://github.com/featurist/html2js-browserify) - Turn crummy HTML into beautiful Javascript: `var myHtml = require('./my.html')`.
 
-* [icsify](https://github.com/maxtaco/icsify) - compile
-`.iced` IcedCoffeeScript files to javascript automatically
+* [html-minifyify](https://github.com/kesla/html-minifyify) - Inline calls to [html-minifier](https://github.com/kangax/html-minifier).
+
+* [icsify](https://github.com/maxtaco/icsify) - compile `.iced` IcedCoffeeScript files to javascript automatically
 
 * [installify](https://github.com/hughsk/installify) - automatically installs your
 missing dependencies for you.
