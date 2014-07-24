@@ -150,3 +150,5 @@ hypothetical es6 with lua's return
 * [typescriptifier](https://github.com/guzart/browserify-typescriptifier) - compile typescript files to javascript
 
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
+
+* [yamlify](https://github.com/dmapper/yamlify) - YAML support for browserify and node.js
