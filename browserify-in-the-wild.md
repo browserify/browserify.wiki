@@ -56,3 +56,6 @@ Browserify makes writing code for the browser as fun and awesome as writing code
 
 [![Discovery and Settlement of the New World](http://www.apstudynotes.org/images/studynotes.png)](http://www.apstudynotes.org/us-history/topics/discovery-and-settlement-of-the-new-world/)
 
+## [Keybase](https://keybase.io/)
+
+Keybase offers a command line tool in Node.js for encrypting and decrypting PGP messages. The same code is also running on their website and allows users to do the encryption there.
