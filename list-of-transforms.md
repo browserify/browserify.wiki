@@ -56,6 +56,8 @@ environment variables (`process.env`) with plain strings.
 * [es6ify](https://github.com/thlorenz/es6ify) - compile ES6 files to
 ES5 javascript automatically
 
+* [espowerify](https://github.com/twada/espowerify) - Weave [power-assert](https://github.com/twada/power-assert) feature into test code.
+
 * [exposify](https://github.com/thlorenz/exposify) expose globals added via a script tag as modules so they can be required (used by [browserify-shim](https://github.com/thlorenz/browserify-shim))
 
 * [folderify](https://github.com/parroit/folderify) - inline content of a
