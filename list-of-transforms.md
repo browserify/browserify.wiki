@@ -118,6 +118,8 @@ core for [PhantomJS](http://phantomjs.org/)
 javascript used in [react](http://facebook.github.io/react/) UI library) files
 to javascript
 
+* [require-globify](https://github.com/capaj/require-globify) - require many js files easily with globbing expressions
+
 * [rewireify](https://github.com/i-like-robots/rewireify) - a port of Rewire that adds setter and getter methods to each module so that their behaviour can be modified for better unit testing.
 
 * [rfileify](https://github.com/ForbesLindesay/rfileify) - inline `rfile(path)`
