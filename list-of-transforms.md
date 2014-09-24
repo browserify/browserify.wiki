@@ -120,6 +120,8 @@ to javascript
 
 * [require-globify](https://github.com/capaj/require-globify) - require many js files easily with globbing expressions
 
+* [require-stylify](https://github.com/capaj/require-stylify) - require styles(CSS, LESS, SASS) which are not inlined, but added to head via href, works with sourcemaps
+
 * [rewireify](https://github.com/i-like-robots/rewireify) - a port of Rewire that adds setter and getter methods to each module so that their behaviour can be modified for better unit testing.
 
 * [rfileify](https://github.com/ForbesLindesay/rfileify) - inline `rfile(path)`
