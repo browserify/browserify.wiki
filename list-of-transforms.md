@@ -155,7 +155,7 @@ hypothetical es6 with lua's return
 
 * [typescriptifier](https://github.com/guzart/browserify-typescriptifier) - compile typescript files to javascript
 
-* [unreachable-branch](https://github.com/zertosh/unreachable-branch) - comments out unreachable code branches in `if` statements, ternaries `?`, and logical operations `||` `&&`
+* [unreachable-branch-transform](https://github.com/zertosh/unreachable-branch-transform) - comments out unreachable code branches in `if` statements, ternaries `?`, and logical operations `||` `&&`
 
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
 
