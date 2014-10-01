@@ -32,6 +32,8 @@ to javascript
 * [combynify](https://github.com/chesles/combynify) - precompile [combyne](https://github.com/tbranyen/combyne) templates
 * [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
 
+* [configurify](https://github.com/fgnass/configurify) - evaluate dynamic expressions on the server and expose the result as static snapshot
+
 * [browserify-compile-templates](https://github.com/robrichard/browserify-compile-templates) - require `.html` file snippets to precompile [Underscore](https://github.com/jashkenas/underscore) templates.
 
 * [concatenify](https://github.com/trodrigues/concatenify) - concatenate files into a bundle
