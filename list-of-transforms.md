@@ -138,6 +138,8 @@ commonJS-incompatible libraries/files browserifyable
 
 * [shortify](https://github.com/bodokaiser/node-shortify) - rewrites `require('./foo/../baz')` to `require('./../../foo/bar/../baz')` or however defined per options
 
+* [stringify](https://github.com/JohnPostlethwait/stringify) - require() text files (templates) inside of your client-side JavaScript files.
+
 * [stripify](https://github.com/alanshaw/stripify) - strip `console.log` lines from your code
 
 * [browserify-swap](https://github.com/thlorenz/browserify-swap) - swaps 
