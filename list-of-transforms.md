@@ -163,6 +163,8 @@ hypothetical es6 with lua's return
 
 * [unreachable-branch-transform](https://github.com/zertosh/unreachable-branch-transform) - comments out unreachable code branches in `if` statements, ternaries `?`, and logical operations `||` `&&`
 
+* [browserify-versionify](https://github.com/webpro/versionify) - Browserify transform to replace placeholder with package version
+
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
 
 * [yamlify](https://github.com/dmapper/yamlify) - YAML support for browserify and node.js
