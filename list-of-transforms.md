@@ -12,7 +12,7 @@ files written using [bliss](https://github.com/cstivers78/bliss)
 * [brfs](https://github.com/substack/brfs) - inline
 `fs.readFileSync()` calls with file contents
 
-* [browserify-css](https://github.com/cheton/browserify-css) - A Browserify transform for bundling, rebasing, inlining, and minifying CSS files
+* [browserify-css](https://github.com/cheton/browserify-css) - transform for bundling, rebasing, inlining, and minifying CSS files
 
 * [bulkify](https://github.com/substack/bulkify) - bulk require whole directories into nested objects using globs
 
