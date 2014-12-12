@@ -174,3 +174,5 @@ hypothetical es6 with lua's return
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
 
 * [yamlify](https://github.com/dmapper/yamlify) - YAML support for browserify and node.js
+
+* [require-mainify](https://github.com/enricostara/require-mainify) - rewrites local require for avoiding the ../../ relative paths problem
