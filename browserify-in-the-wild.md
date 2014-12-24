@@ -59,3 +59,7 @@ Browserify makes writing code for the browser as fun and awesome as writing code
 ## [Keybase](https://keybase.io/)
 
 Keybase offers a command line tool in Node.js for encrypting and decrypting PGP messages. The same code is also running on their website and allows users to do the encryption there.
+
+## [Yahoo Play](https://screen.yahoo.com/play/)
+
+Yahoo Play lets you watch and discover new music videos and shows you interesting facts about your favorite artists, songs, and videos. We used browserify to manage our client-side dependencies.
