@@ -111,7 +111,7 @@ javascript automatically
 
 * [browserify-ng-html2js](https://www.npmjs.org/package/browserify-ng-html2js) - compile angular templates into angular modules. 
 
-* [ngify](https://www.npmjs.com/package/ngify) - compile angular templates with options for specifying the module name by package.
+* [ngify](https://www.npmjs.com/package/ngify) - compile angular templates with an option for specifying the module name by package.
 
 * [nunjucksify](https://github.com/rotundasoftware/nunjucksify) - precompile [nunjucks](http://mozilla.github.io/nunjucks/) templates.
 
