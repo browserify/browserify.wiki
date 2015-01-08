@@ -63,3 +63,10 @@ Keybase offers a command line tool in Node.js for encrypting and decrypting PGP 
 ## [Yahoo Play](https://screen.yahoo.com/play/)
 
 Yahoo Play lets you watch and discover new music videos and shows you interesting facts about your favorite artists, songs, and videos. We used browserify to manage our client-side dependencies.
+
+## [Select3](https://github.com/arendjr/select3/)
+
+Select3 is a modular selection library for jQuery. It uses Browserify to generate stand-alone bundles of the library. Browserify is a great fit for this scenario because of two reasons:
+
+ * The generated are bundles are fully stand-alone, yet carry only a minimal amount of support code to map the dependencies internally.
+ * The CommonJS format makes it very easy to write code for a client-side library, while being able to create unit tests using NodeUnit.
