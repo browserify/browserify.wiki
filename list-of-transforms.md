@@ -178,3 +178,5 @@ hypothetical es6 with lua's return
 * [yamlify](https://github.com/dmapper/yamlify) - YAML support for browserify and node.js
 
 * [requirish](https://github.com/enricostara/requirish) - tool for avoiding the ../../../ relative paths problem and includes a browserify-transform to rewrites require() for browser
+
+* [varify](https://github.com/thlorenz/varify) - converts all `const` assignments to `var` assignments.
