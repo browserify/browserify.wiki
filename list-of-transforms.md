@@ -66,6 +66,8 @@ ES5 javascript automatically
 
 * [exposify](https://github.com/thlorenz/exposify) expose globals added via a script tag as modules so they can be required (used by [browserify-shim](https://github.com/thlorenz/browserify-shim))
 
+* [falafelify](https://github.com/KenPowers/falafelify) Run your modules through [falafel](https://github.com/substack/node-falafel) while bundling.
+
 * [folderify](https://github.com/parroit/folderify) - inline content of a
 directory imported using
 [include-folder](https://github.com/parroit/include-folder).
