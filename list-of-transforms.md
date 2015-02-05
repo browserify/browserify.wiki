@@ -130,6 +130,8 @@ core for [PhantomJS](http://phantomjs.org/)
 javascript used in [react](http://facebook.github.io/react/) UI library) files
 to javascript
 
+* [redirectify](https://github.com/lukehansell-hx/redirectify) - redirect require statements during bundle() if specified override folder is found
+
 * [require-globify](https://github.com/capaj/require-globify) - require many js files easily with globbing expressions
 
 * [require-stylify](https://github.com/capaj/require-stylify) - require styles(CSS, LESS, SASS) which are not inlined, but added to head via href, works with sourcemaps
