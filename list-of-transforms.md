@@ -78,6 +78,8 @@ Files content is inlined using [brfs](https://github.com/substack/brfs)
 
 * [glslify](https://github.com/chrisdickinson/glslify) - use npm modules in WebGL GLSL shaders
 
+* [graspify](https://github.com/dfcreative/graspify) - replace code via grasp
+
 * [hbsfy](https://github.com/epeli/node-hbsfy) - precompile handlebars
 templates to javascript functions automatically
 
