@@ -147,6 +147,8 @@ calls with file contents
 * [rfolderify](https://github.com/quarterto/rfolderify) - turn calls to rfolder
 into a map of requires of the files in the thing
 
+* [riotify](https://github.com/jhthorsen/riotify) - pre-compile [Riot.js](https://github.com/muut/riotjs) templates
+
 * [sassify](https://github.com/davidguttman/sassify) - SASS precompiler and CSS handler. `require` the contents of (S)CSS files as a string and/or automatically inject them into a document at runtime by using the option --auto-inject.
 
 * [browserify-shim](https://github.com/thlorenz/browserify-shim) - make
