@@ -2,7 +2,7 @@ Here is a list of browserify transforms:
 
 You should also consult the [packages on npm with the browserify-transform tag](https://npmjs.org/browse/keyword/browserify-transform).
 
-* [6to5ify](https://github.com/6to5/6to5ify) - turn ES6+ code into readable vanilla ES5 with source maps
+* [babelify](https://github.com/babel/babelify) (formerly "6to5ify") - turn ES6+ code into readable vanilla ES5 with source maps
 
 * [aliasify](https://github.com/benbria/aliasify) - remap require calls at build time.
 
