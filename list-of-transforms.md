@@ -2,9 +2,10 @@ Here is a list of browserify transforms:
 
 You should also consult the [packages on npm with the browserify-transform tag](https://npmjs.org/browse/keyword/browserify-transform).
 
-* [babelify](https://github.com/babel/babelify) (formerly "6to5ify") - turn ES6+ code into readable vanilla ES5 with source maps
 
 * [aliasify](https://github.com/benbria/aliasify) - remap require calls at build time.
+
+* [babelify](https://github.com/babel/babelify) (formerly "6to5ify") - turn ES6+ code into readable vanilla ES5 with source maps
 
 * [blissify](https://github.com/agilemd/blissify) - compile `.html` 
 files written using [bliss](https://github.com/cstivers78/bliss)
@@ -66,6 +67,8 @@ ES5 javascript automatically
 
 * [exposify](https://github.com/thlorenz/exposify) expose globals added via a script tag as modules so they can be required (used by [browserify-shim](https://github.com/thlorenz/browserify-shim))
 
+* [extensify](https://github.com/oliverwoodings/extensify) - require files other than .js without specifying the extension (e.g .jsx files)
+
 * [falafelify](https://github.com/KenPowers/falafelify) Run your modules through [falafel](https://github.com/substack/node-falafel) while bundling.
 
 * [folderify](https://github.com/parroit/folderify) - inline content of a
@@ -123,6 +126,8 @@ javascript automatically
 
 * [phantomjsify](https://github.com/twolfson/phantomjsify) - shim out node.js
 core for [PhantomJS](http://phantomjs.org/)
+
+* [pkgify](https://github.com/oliverwoodings/pkgify) - more efficient and extensive alternative to aliasify and remapify
 
 * [pogoify](https://github.com/featurist/pogoify) - compile [pogoscript](http://pogoscript.org/) files.
 
