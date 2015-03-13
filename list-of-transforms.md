@@ -124,6 +124,8 @@ javascript automatically
 
 * [partialify](https://github.com/bclinkinbeard/partialify) - `require()`-able HTML, CSS, JSON and (potentially) more
 
+* [pathmodify](https://github.com/jmm/pathmodify) - Rewrite (alias, map) `require()` calls to avoid `../` and `./` relative paths and still use programmatic transforms. Also dynamically control module exposure. (Actually a plugin, not a transform.)
+
 * [phantomjsify](https://github.com/twolfson/phantomjsify) - shim out node.js
 core for [PhantomJS](http://phantomjs.org/)
 
