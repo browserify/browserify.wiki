@@ -78,3 +78,7 @@ Select3 is a modular selection library for jQuery. It uses Browserify to generat
 ## [Instant](https://instant.io)
 
 Secure, anonymous, streaming file transfer Download/upload files using the [WebTorrent](https://webtorrent.io) protocol (BitTorrent over WebRTC).
+
+## [ABC News](http://www.abc.net.au/news) (Australia)
+
+Most of the embedded apps, interactive graphics/maps/quizzes and pieces of long-form journalism within the news site are browserify projects, allowing us to easily reuse our growing list of UI components and utilities.
