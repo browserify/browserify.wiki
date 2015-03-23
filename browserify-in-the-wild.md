@@ -82,3 +82,7 @@ Secure, anonymous, streaming file transfer Download/upload files using the [WebT
 ## [ABC News](http://www.abc.net.au/news) (Australia)
 
 Most of the embedded apps, interactive graphics/maps/quizzes and pieces of long-form journalism within the news site are browserify projects, allowing us to easily reuse our growing list of UI components and utilities.
+
+## [BBC](http://www.bbc.co.uk/blogs/internet/entries/47a96d23-ae04-444e-808f-678e6809765d)
+
+"All our scripts are bundled together using Browserify, which allows us to mix both the AMD and the CommonJS module loading systems. Utilising a mix of these two loading systems means we are not restricted in our choice of open source libraries because of the mechanism implemented in a particular module." - from [How we built the new BBC Homepage](http://www.bbc.co.uk/blogs/internet/entries/47a96d23-ae04-444e-808f-678e6809765d).
