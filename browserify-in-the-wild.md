@@ -74,3 +74,7 @@ Select3 is a modular selection library for jQuery. It uses Browserify to generat
 
  * The generated are bundles are fully stand-alone, yet carry only a minimal amount of support code to map the dependencies internally.
  * The CommonJS format makes it very easy to write code for a client-side library, while being able to create unit tests using NodeUnit.
+
+## [Instant](https://instant.io)
+
+Secure, anonymous, streaming file transfer Download/upload files using the [WebTorrent](https://webtorrent.io) protocol (BitTorrent over WebRTC).
