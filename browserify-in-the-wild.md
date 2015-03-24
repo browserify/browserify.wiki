@@ -91,3 +91,7 @@ Most of the embedded apps, interactive graphics/maps/quizzes and pieces of long-
 
 Sozi is a *zooming* presentation tool based on SVG and JavaScript.
 The presentation editor can be run either as a hosted web application or as a desktop application using [NW.js](http://nwjs.io/). Both are generated from the same sources and benefit from the same node modules thanks to Browserify.
+
+## [TagHub](https://www.taghub.net)
+
+TagHub is product lifecycle management solution. Think of it as a "facebook for things". We use browserify to bundle a variety of client side applications talking with our API.
