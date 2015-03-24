@@ -95,3 +95,7 @@ The presentation editor can be run either as a hosted web application or as a de
 ## [TagHub](https://www.taghub.net)
 
 TagHub is product lifecycle management solution. Think of it as a "facebook for things". We use browserify to bundle a variety of client side applications talking with our API.
+
+## [ClubHut](https://clubhut.co)
+
+ClubHut is cabin allocation SAS. If your company/club/family etc. has one or more cabins that need fair allocation, ClubHut can help. We bundle all the things with browserify.
