@@ -86,3 +86,8 @@ Most of the embedded apps, interactive graphics/maps/quizzes and pieces of long-
 ## [BBC](http://www.bbc.co.uk/blogs/internet/entries/47a96d23-ae04-444e-808f-678e6809765d)
 
 "All our scripts are bundled together using Browserify, which allows us to mix both the AMD and the CommonJS module loading systems. Utilising a mix of these two loading systems means we are not restricted in our choice of open source libraries because of the mechanism implemented in a particular module." - from [How we built the new BBC Homepage](http://www.bbc.co.uk/blogs/internet/entries/47a96d23-ae04-444e-808f-678e6809765d).
+
+## [Sozi](http://sozi.baierouge.fr)
+
+Sozi is a *zooming* presentation tool based on SVG and JavaScript.
+The presentation editor can be run either as a hosted web application or as a desktop application using [NW.js](http://nwjs.io/). Both are generated from the same sources and benefit from the same node modules thanks to Browserify.
