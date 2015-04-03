@@ -8,8 +8,8 @@ Make a reasonable attempt to search open and closed issues and pull requests to 
 
 ## example
 Create a minimal test case. This should contain the minimal amount of code and information necessary to reproduce the problem. At minimum it should generally include:
-    1. The version of browserify you're using
-    2. The API call or CLI command you're using to invoke browserify.
+  1. The version of browserify you're using
+  2. The API call or CLI command you're using to invoke browserify.
 
   You should exclude layers of complexity over browserify, like gulp or grunt code, unless it's necessary to demonstrate the problem (and it still suggests a problem with browserify itself). If you must include that sort of thing, narrow it down to the relevant parts as much as possible. Don't paste a whole `gulpfile` with a bunch of tasks unrelated to the browserify issue.
 
