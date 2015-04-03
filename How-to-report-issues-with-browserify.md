@@ -17,7 +17,7 @@ Create a minimal test case. This should contain the minimal amount of code and i
 
   It may be necessary to include some information about your file system, such as the location and contents of files you're giving as input to browserify. Again, try to show the fewest, most minimal example files that will demonstrate the problem.
 
-## markup
+## formatting
 Mark up code in your issue report. There are 2 primary ways of doing this in GitHub issues:
 
 1. Enclose inline code in backticks (`` ` ``). This is appropriate for things like variable and file names.
