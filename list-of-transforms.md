@@ -175,8 +175,6 @@ environment variable
 
 * [swigify](https://github.com/bodokaiser/node-swigify) - precompiles `include` and `extends` tags in swig templates
 
-* [traceurify](https://github.com/guzart/browserify-traceurify) - transform ES6 to ES5 using traceur
-
 * [transfigurify](https://github.com/thlorenz/transfigurify) - configure which transforms get applied to your package via an environment variable
 
 * [turn](https://github.com/juliangruber/turn) - minimal modules for a
