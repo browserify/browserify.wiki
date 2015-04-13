@@ -99,3 +99,7 @@ TagHub is product lifecycle management solution. Think of it as a "facebook for 
 ## [ClubHut](https://clubhut.co)
 
 ClubHut is cabin allocation SAS. If your company/club/family etc. has one or more cabins that need fair allocation, ClubHut can help. We bundle all the things with browserify.
+
+## [BOMtotal](http://www.bomtotal.com)
+
+BOMtotal is a free service that produces a Bill of Materials for any piece of software. We bundle all our client side code with browserify.
