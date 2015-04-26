@@ -57,6 +57,8 @@ to Node-style modules automatically
 [component](https://github.com/component/component) client packages seamlessly
 with browserify.
 
+* [detachkify](https://github.com/adnanh/detachkify) - allow usage of absolute paths in require statements
+
 * [envify](https://github.com/hughsk/envify) - Selectively replace Node-style
 environment variables (`process.env`) with plain strings.
 
