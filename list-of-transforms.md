@@ -28,6 +28,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [debowerify](https://github.com/eugeneware/debowerify) - use [bower](http://bower.io) client packages more easily with browserify.
 * [decomponentify](https://github.com/eugeneware/decomponentify) - use [component](https://github.com/component/component) client packages seamlessly with browserify.
 * [detachkify](https://github.com/adnanh/detachkify) - allow usage of absolute paths in require statements
+* [dustify](https://github.com/alexgorbatchev/dustify) - converts Dust.js templates to JavaScript modules.
 * [envify](https://github.com/hughsk/envify) - Selectively replace Node-style environment variables (`process.env`) with plain strings.
 * [es6ify](https://github.com/thlorenz/es6ify) - compile ES6 files to ES5 javascript automatically
 * [espowerify](https://github.com/twada/espowerify) - Weave [power-assert](https://github.com/twada/power-assert) feature into test code.
