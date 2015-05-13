@@ -23,9 +23,9 @@ There are two main ways that people like to recompile browserify bundles automat
 
 ### Standalone Tools
 
-- [watchify] efficiently re-compile the bundle automatically when you edit files
 - [parcelify](https://github.com/rotundasoftware/parcelify) Output css or other bundles based on the browserify dependency graph.
 - [refreshify](https://github.com/alexanderGugel/refreshify) is like watchify, but has desktop notifications and live-reload built in
+- [watchify] efficiently re-compile the bundle automatically when you edit files
 
 ## Compiler Pipeline
 
