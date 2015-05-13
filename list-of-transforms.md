@@ -2,198 +2,83 @@ Here is a list of browserify transforms:
 
 You should also consult the [packages on npm with the browserify-transform tag](https://npmjs.org/browse/keyword/browserify-transform).
 
-
 * [aliasify](https://github.com/benbria/aliasify) - remap require calls at build time.
-
 * [babelify](https://github.com/babel/babelify) (formerly "6to5ify") - turn ES6+ code into readable vanilla ES5 with source maps
-
-* [blissify](https://github.com/agilemd/blissify) - compile `.html` 
-files written using [bliss](https://github.com/cstivers78/bliss)
-
-* [brfs](https://github.com/substack/brfs) - inline
-`fs.readFileSync()` calls with file contents
-
-* [browserify-css](https://github.com/cheton/browserify-css) - transform for bundling, rebasing, inlining, and minifying CSS files
-
-* [bulkify](https://github.com/substack/bulkify) - bulk require whole directories into nested objects using globs
-
-* [cacheify](https://github.com/bockit/cacheify) - wraps around other
-transforms, caching their results to speed up bundling.
-
-* [caching-coffeeify](https://github.com/thlorenz/caching-coffeeify) - coffeeify
-version that caches previously compiled files to optimize the compilation step
-
-* [cocoify](https://github.com/superjoe30/cocoify) - transform for
-[coco](https://github.com/satyr/coco), unfancy coffeescript
-
-* [coffeeify](https://github.com/jnordberg/coffeeify) - compile
-`.coffee` files to javascript automatically
-
-* [coffee-reactify](https://github.com/jsdf/coffee-reactify) - compile
-`.coffee` and `.cjsx` files with CJSX (a superset of
-coffeescript used with the [react](http://facebook.github.io/react/) UI library)
-to javascript
-
-* [combynify](https://github.com/chesles/combynify) - precompile [combyne](https://github.com/tbranyen/combyne) templates
-* [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
-
-* [configurify](https://github.com/fgnass/configurify) - evaluate dynamic expressions on the server and expose the result as static snapshot
-
+* [blissify](https://github.com/agilemd/blissify) - compile `.html` files written using [bliss](https://github.com/cstivers78/bliss)
+* [brfs](https://github.com/substack/brfs) - inline `fs.readFileSync()` calls with file contents
 * [browserify-compile-templates](https://github.com/robrichard/browserify-compile-templates) - require `.html` file snippets to precompile [Underscore](https://github.com/jashkenas/underscore) templates.
-
-* [concatenify](https://github.com/trodrigues/concatenify) - concatenate files into a bundle
-
-* [cssify](https://github.com/davidguttman/cssify) - require `.css` files to add styles to the page
-
-* [csvify](https://npmjs.org/package/node-csvify) - CSV and TSV transformations
-
-* [deAMDify](https://github.com/jaredhanson/deamdify) - translate AMD modules
-to Node-style modules automatically
-
-* [debowerify](https://github.com/eugeneware/debowerify) - use
-[bower](http://bower.io) client packages more easily with browserify.
-
-* [decomponentify](https://github.com/eugeneware/decomponentify) - use
-[component](https://github.com/component/component) client packages seamlessly
-with browserify.
-
-* [detachkify](https://github.com/adnanh/detachkify) - allow usage of absolute paths in require statements
-
-* [envify](https://github.com/hughsk/envify) - Selectively replace Node-style
-environment variables (`process.env`) with plain strings.
-
-* [es6ify](https://github.com/thlorenz/es6ify) - compile ES6 files to
-ES5 javascript automatically
-
-* [espowerify](https://github.com/twada/espowerify) - Weave [power-assert](https://github.com/twada/power-assert) feature into test code.
-
-* [exposify](https://github.com/thlorenz/exposify) expose globals added via a script tag as modules so they can be required (used by [browserify-shim](https://github.com/thlorenz/browserify-shim))
-
-* [extensify](https://github.com/oliverwoodings/extensify) - require files other than .js without specifying the extension (e.g .jsx files)
-
-* [falafelify](https://github.com/KenPowers/falafelify) Run your modules through [falafel](https://github.com/substack/node-falafel) while bundling.
-
-* [folderify](https://github.com/parroit/folderify) - inline content of a
-directory imported using
-[include-folder](https://github.com/parroit/include-folder).
-Files content is inlined using [brfs](https://github.com/substack/brfs)
-
-* [gorillaify](https://github.com/unc0/gorillaify) - compile
-`.gs`([gorillascript](http://ckknight.github.io/gorillascript)) files to javascript automatically
-
-* [glslify](https://github.com/chrisdickinson/glslify) - use npm modules in WebGL GLSL shaders
-
-* [graspify](https://github.com/dfcreative/graspify) - replace code via grasp
-
-* [hbsfy](https://github.com/epeli/node-hbsfy) - precompile handlebars
-templates to javascript functions automatically
-
-* [html2js](https://github.com/featurist/html2js-browserify) - Turn crummy HTML into beautiful Javascript: `var myHtml = require('./my.html')`.
-
-* [html-minifyify](https://github.com/kesla/html-minifyify) - Inline calls to [html-minifier](https://github.com/kangax/html-minifier).
-
-* [icsify](https://github.com/maxtaco/icsify) - compile `.iced` IcedCoffeeScript files to javascript automatically
-
-* [installify](https://github.com/hughsk/installify) - automatically installs your
-missing dependencies for you.
-
+* [browserify-css](https://github.com/cheton/browserify-css) - transform for bundling, rebasing, inlining, and minifying CSS files
 * [browserify-istanbul](https://github.com/devongovett/browserify-istanbul) - a transform for the istanbul code coverage tool
-
-* [jadeify](https://github.com/domenic/jadeify) - include Jade files as compiled js templates.
-
-* [jedify](https://github.com/tellnes/jedify) - transform po files to
-[Jed](http://slexaxton.github.io/Jed/) instances.
-
-* [jisonify](https://github.com/schmich/jisonify) - include [Jison](https://github.com/zaach/jison) parsers in your project
-
-* [jstify](https://github.com/zertosh/jstify) - require `.jst`/`.tpl` files to precompile [Underscore](https://github.com/jashkenas/underscore) and [Lo-Dash](https://github.com/lodash/lodash) templates (with [HTML minification](https://github.com/kangax/html-minifier))
-
-* [jstransformify](https://github.com/andreypopp/jstransformify) - apply source to source AST transformations and generate source maps for them
-
-* [lessify](https://npmjs.org/package/node-lessify) - LESS precompiler and CSS
-plugin
-
-* [liveify](https://github.com/quarterto/liveify) - compile livescript files to
-javascript automatically
-
-* [mithrilify](https://github.com/sectore/mithrilify) - converting [Mithril](http://lhorie.github.io/mithril/index.html) view templates based on [msx](https://github.com/insin/msx)
-
 * [browserify-ng-html2js](https://www.npmjs.org/package/browserify-ng-html2js) - compile angular templates into angular modules. 
-
-* [ngify](https://www.npmjs.com/package/ngify) - load HTML files into Angular's $templateCache and eliminate hard Angular dependency in JavaScript files by using annotations.
-
-* [nunjucksify](https://github.com/rotundasoftware/nunjucksify) - precompile [nunjucks](http://mozilla.github.io/nunjucks/) templates.
-
-* [partialify](https://github.com/bclinkinbeard/partialify) - `require()`-able HTML, CSS, JSON and (potentially) more
-
-* [pathmodify](https://github.com/jmm/pathmodify) - Rewrite (alias, map) `require()` calls to avoid `../` and `./` relative paths and still use programmatic transforms. Also dynamically control module exposure. (Actually a plugin, not a transform.)
-
-* [phantomjsify](https://github.com/twolfson/phantomjsify) - shim out node.js
-core for [PhantomJS](http://phantomjs.org/)
-
-* [pkgify](https://github.com/oliverwoodings/pkgify) - more efficient and extensive alternative to aliasify and remapify
-
-* [pogoify](https://github.com/featurist/pogoify) - compile [pogoscript](http://pogoscript.org/) files.
-
-* [ractivate](https://github.com/jrajav/ractivate) - pre-parse [Ractive.js](http://www.ractivejs.org/) templates
-
-* [reactify](https://github.com/andreypopp/reactify) - compile JSX (superset of
-javascript used in [react](http://facebook.github.io/react/) UI library) files
-to javascript
-
-* [redirectify](https://github.com/lukehansell-hx/redirectify) - redirect require statements during bundle() if specified override folder is found
-
-* [require-globify](https://github.com/capaj/require-globify) - require many js files easily with globbing expressions
-
-* [require-stylify](https://github.com/capaj/require-stylify) - require styles(CSS, LESS, SASS) which are not inlined, but added to head via href, works with sourcemaps
-
-* [rewireify](https://github.com/i-like-robots/rewireify) - a port of Rewire that adds setter and getter methods to each module so that their behaviour can be modified for better unit testing.
-
-* [rfileify](https://github.com/ForbesLindesay/rfileify) - inline `rfile(path)`
-calls with file contents
-(also supports `ruglify` and any other `rfile` derivatives)
-
-* [rfolderify](https://github.com/quarterto/rfolderify) - turn calls to rfolder
-into a map of requires of the files in the thing
-
-* [riotify](https://github.com/jhthorsen/riotify) - pre-compile [Riot.js](https://github.com/muut/riotjs) templates
-
-* [sassify](https://github.com/davidguttman/sassify) - SASS precompiler and CSS handler. `require` the contents of (S)CSS files as a string and/or automatically inject them into a document at runtime by using the option --auto-inject.
-
-* [browserify-shim](https://github.com/thlorenz/browserify-shim) - make
-commonJS-incompatible libraries/files browserifyable
-
-* [shortify](https://github.com/bodokaiser/node-shortify) - rewrites `require('./foo/../baz')` to `require('./../../foo/bar/../baz')` or however defined per options
-
-* [stringify](https://github.com/JohnPostlethwait/stringify) - require() text files (templates) inside of your client-side JavaScript files.
-
-* [stripify](https://github.com/alanshaw/stripify) - strip `console.log` lines from your code
-
-* [browserify-swap](https://github.com/thlorenz/browserify-swap) - swaps 
-out modules according to a config in your package.json selected via an 
-environment variable
-
-* [sweetify](https://github.com/andreypopp/sweetify) - transform for loading and transforming code with [Sweet.js](http://sweetjs.org/) macros
-
-* [swigify](https://github.com/bodokaiser/node-swigify) - precompiles `include` and `extends` tags in swig templates
-
-* [transfigurify](https://github.com/thlorenz/transfigurify) - configure which transforms get applied to your package via an environment variable
-
-* [turn](https://github.com/juliangruber/turn) - minimal modules for a
-hypothetical es6 with lua's return
-
-* [typescriptifier](https://github.com/guzart/browserify-typescriptifier) - compile typescript files to javascript
-
-* [unreachable-branch-transform](https://github.com/zertosh/unreachable-branch-transform) - comments out unreachable code branches in `if` statements, ternaries `?`, and logical operations `||` `&&`
-
+* [browserify-shim](https://github.com/thlorenz/browserify-shim) - make commonJS-incompatible libraries/files browserifyable
+* [browserify-swap](https://github.com/thlorenz/browserify-swap) - swaps out modules according to a config in your package.json selected via an environment variable
 * [browserify-versionify](https://github.com/webpro/versionify) - Browserify transform to replace placeholder with package version
-
-* [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
-
-* [yamlify](https://github.com/dmapper/yamlify) - YAML support for browserify and node.js
-
+* [bulkify](https://github.com/substack/bulkify) - bulk require whole directories into nested objects using globs
+* [cacheify](https://github.com/bockit/cacheify) - wraps around other transforms, caching their results to speed up bundling.
+* [caching-coffeeify](https://github.com/thlorenz/caching-coffeeify) - coffeeify version that caches previously compiled files to optimize the compilation step
+* [cocoify](https://github.com/superjoe30/cocoify) - transform for [coco](https://github.com/satyr/coco), unfancy coffeescript
+* [coffee-reactify](https://github.com/jsdf/coffee-reactify) - compile `.coffee` and `.cjsx` files with CJSX (a superset of coffeescript used with the [react](http://facebook.github.io/react/) UI library) to javascript
+* [coffeeify](https://github.com/jnordberg/coffeeify) - compile `.coffee` files to javascript automatically
+* [combynify](https://github.com/chesles/combynify) - precompile [combyne](https://github.com/tbranyen/combyne) templates* [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
+* [concatenify](https://github.com/trodrigues/concatenify) - concatenate files into a bundle
+* [configurify](https://github.com/fgnass/configurify) - evaluate dynamic expressions on the server and expose the result as static snapshot
+* [cssify](https://github.com/davidguttman/cssify) - require `.css` files to add styles to the page
+* [csvify](https://npmjs.org/package/node-csvify) - CSV and TSV transformations
+* [deAMDify](https://github.com/jaredhanson/deamdify) - translate AMD modules to Node-style modules automatically
+* [debowerify](https://github.com/eugeneware/debowerify) - use [bower](http://bower.io) client packages more easily with browserify.
+* [decomponentify](https://github.com/eugeneware/decomponentify) - use [component](https://github.com/component/component) client packages seamlessly with browserify.
+* [detachkify](https://github.com/adnanh/detachkify) - allow usage of absolute paths in require statements
+* [envify](https://github.com/hughsk/envify) - Selectively replace Node-style environment variables (`process.env`) with plain strings.
+* [es6ify](https://github.com/thlorenz/es6ify) - compile ES6 files to ES5 javascript automatically
+* [espowerify](https://github.com/twada/espowerify) - Weave [power-assert](https://github.com/twada/power-assert) feature into test code.
+* [exposify](https://github.com/thlorenz/exposify) expose globals added via a script tag as modules so they can be required (used by [browserify-shim](https://github.com/thlorenz/browserify-shim))
+* [extensify](https://github.com/oliverwoodings/extensify) - require files other than .js without specifying the extension (e.g .jsx files)
+* [falafelify](https://github.com/KenPowers/falafelify) Run your modules through [falafel](https://github.com/substack/node-falafel) while bundling.
+* [folderify](https://github.com/parroit/folderify) - inline content of a directory imported using [include-folder](https://github.com/parroit/include-folder). Files content is inlined using [brfs](https://github.com/substack/brfs)
+* [glslify](https://github.com/chrisdickinson/glslify) - use npm modules in WebGL GLSL shaders
+* [gorillaify](https://github.com/unc0/gorillaify) - compile `.gs`([gorillascript](http://ckknight.github.io/gorillascript)) files to javascript automatically
+* [graspify](https://github.com/dfcreative/graspify) - replace code via grasp
+* [hbsfy](https://github.com/epeli/node-hbsfy) - precompile handlebars templates to javascript functions automatically
+* [html-minifyify](https://github.com/kesla/html-minifyify) - Inline calls to [html-minifier](https://github.com/kangax/html-minifier).
+* [html2js](https://github.com/featurist/html2js-browserify) - Turn crummy HTML into beautiful Javascript: `var myHtml = require('./my.html')`.
+* [icsify](https://github.com/maxtaco/icsify) - compile `.iced` IcedCoffeeScript files to javascript automatically
+* [installify](https://github.com/hughsk/installify) - automatically installs your missing dependencies for you.
+* [jadeify](https://github.com/domenic/jadeify) - include Jade files as compiled js templates.
+* [jedify](https://github.com/tellnes/jedify) - transform po files to [Jed](http://slexaxton.github.io/Jed/) instances.
+* [jisonify](https://github.com/schmich/jisonify) - include [Jison](https://github.com/zaach/jison) parsers in your project
+* [jstify](https://github.com/zertosh/jstify) - require `.jst`/`.tpl` files to precompile [Underscore](https://github.com/jashkenas/underscore) and [Lo-Dash](https://github.com/lodash/lodash) templates (with [HTML minification](https://github.com/kangax/html-minifier))
+* [jstransformify](https://github.com/andreypopp/jstransformify) - apply source to source AST transformations and generate source maps for them
+* [lessify](https://npmjs.org/package/node-lessify) - LESS precompiler and CSS plugin
+* [liveify](https://github.com/quarterto/liveify) - compile livescript files to javascript automatically
+* [mithrilify](https://github.com/sectore/mithrilify) - converting [Mithril](http://lhorie.github.io/mithril/index.html) view templates based on [msx](https://github.com/insin/msx)
+* [ngify](https://www.npmjs.com/package/ngify) - load HTML files into Angular's $templateCache and eliminate hard Angular dependency in JavaScript files by using annotations.
+* [nunjucksify](https://github.com/rotundasoftware/nunjucksify) - precompile [nunjucks](http://mozilla.github.io/nunjucks/) templates.
+* [partialify](https://github.com/bclinkinbeard/partialify) - `require()`-able HTML, CSS, JSON and (potentially) more
+* [pathmodify](https://github.com/jmm/pathmodify) - Rewrite (alias, map) `require()` calls to avoid `../` and `./` relative paths and still use programmatic transforms. Also dynamically control module exposure. (Actually a plugin, not a transform.)
+* [phantomjsify](https://github.com/twolfson/phantomjsify) - shim out node.js core for [PhantomJS](http://phantomjs.org/)
+* [pkgify](https://github.com/oliverwoodings/pkgify) - more efficient and extensive alternative to aliasify and remapify
+* [pogoify](https://github.com/featurist/pogoify) - compile [pogoscript](http://pogoscript.org/) files.
+* [ractivate](https://github.com/jrajav/ractivate) - pre-parse [Ractive.js](http://www.ractivejs.org/) templates
+* [reactify](https://github.com/andreypopp/reactify) - compile JSX (superset of javascript used in [react](http://facebook.github.io/react/) UI library) files to javascript
+* [redirectify](https://github.com/lukehansell-hx/redirectify) - redirect require statements during bundle() if specified override folder is found
+* [require-globify](https://github.com/capaj/require-globify) - require many js files easily with globbing expressions
+* [require-stylify](https://github.com/capaj/require-stylify) - require styles(CSS, LESS, SASS) which are not inlined, but added to head via href, works with sourcemaps
 * [requirish](https://github.com/enricostara/requirish) - tool for avoiding the ../../../ relative paths problem and includes a browserify-transform to rewrites require() for browser
-
-* [varify](https://github.com/thlorenz/varify) - converts all `const` assignments to `var` assignments.
-
+* [rewireify](https://github.com/i-like-robots/rewireify) - a port of Rewire that adds setter and getter methods to each module so that their behaviour can be modified for better unit testing.
+* [rfileify](https://github.com/ForbesLindesay/rfileify) - inline `rfile(path)` calls with file contents (also supports `ruglify` and any other `rfile` derivatives)
+* [rfolderify](https://github.com/quarterto/rfolderify) - turn calls to rfolder into a map of requires of the files in the thing
+* [riotify](https://github.com/jhthorsen/riotify) - pre-compile [Riot.js](https://github.com/muut/riotjs) templates
+* [sassify](https://github.com/davidguttman/sassify) - SASS precompiler and CSS handler. `require` the contents of (S)CSS files as a string and/or automatically inject them into a document at runtime by using the option --auto-inject.
+* [shortify](https://github.com/bodokaiser/node-shortify) - rewrites `require('./foo/../baz')` to `require('./../../foo/bar/../baz')` or however defined per options
+* [stringify](https://github.com/JohnPostlethwait/stringify) - require() text files (templates) inside of your client-side JavaScript files.
+* [stripify](https://github.com/alanshaw/stripify) - strip `console.log` lines from your code
 * [svg-reactify](https://github.com/coma/svg-reactify) - transform SVG files into React elements.
+* [sweetify](https://github.com/andreypopp/sweetify) - transform for loading and transforming code with [Sweet.js](http://sweetjs.org/) macros
+* [swigify](https://github.com/bodokaiser/node-swigify) - precompiles `include` and `extends` tags in swig templates
+* [transfigurify](https://github.com/thlorenz/transfigurify) - configure which transforms get applied to your package via an environment variable
+* [turn](https://github.com/juliangruber/turn) - minimal modules for a hypothetical es6 with lua's return
+* [typescriptifier](https://github.com/guzart/browserify-typescriptifier) - compile typescript files to javascript
+* [unreachable-branch-transform](https://github.com/zertosh/unreachable-branch-transform) - comments out unreachable code branches in `if` statements, ternaries `?`, and logical operations `||` `&&`
+* [varify](https://github.com/thlorenz/varify) - converts all `const` assignments to `var` assignments.
+* [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
+* [yamlify](https://github.com/dmapper/yamlify) - YAML support for browserify and node.js
