@@ -7,6 +7,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [blissify](https://github.com/agilemd/blissify) - compile `.html` files written using [bliss](https://github.com/cstivers78/bliss)
 * [brfs](https://github.com/substack/brfs) - inline `fs.readFileSync()` calls with file contents
 * [browserify-compile-templates](https://github.com/robrichard/browserify-compile-templates) - require `.html` file snippets to precompile [Underscore](https://github.com/jashkenas/underscore) templates.
+* [browserify-cdnjs](https://github.com/dsdenes/browserify-cdnjs) - Browserify transform to require libraries from jsDelivr
 * [browserify-css](https://github.com/cheton/browserify-css) - transform for bundling, rebasing, inlining, and minifying CSS files
 * [browserify-istanbul](https://github.com/devongovett/browserify-istanbul) - a transform for the istanbul code coverage tool
 * [browserify-ng-html2js](https://www.npmjs.org/package/browserify-ng-html2js) - compile angular templates into angular modules. 
