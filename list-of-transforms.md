@@ -26,6 +26,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [cssify](https://github.com/davidguttman/cssify) - require `.css` files to add styles to the page
 * [csvify](https://npmjs.org/package/node-csvify) - CSV and TSV transformations
 * [deAMDify](https://github.com/jaredhanson/deamdify) - translate AMD modules to Node-style modules automatically
+* [css-modulesify](https://github.com/css-modules/css-modulesify) - locally-scope your css with [CSS Modules](https://github.com/css-modules/css-modules).
 * [debowerify](https://github.com/eugeneware/debowerify) - use [bower](http://bower.io) client packages more easily with browserify.
 * [decomponentify](https://github.com/eugeneware/decomponentify) - use [component](https://github.com/component/component) client packages seamlessly with browserify.
 * [detachkify](https://github.com/adnanh/detachkify) - allow usage of absolute paths in require statements
