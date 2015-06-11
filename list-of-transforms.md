@@ -10,6 +10,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [browserify-cdnjs](https://github.com/dsdenes/browserify-cdnjs) - Browserify transform to require libraries from jsDelivr
 * [browserify-css](https://github.com/cheton/browserify-css) - transform for bundling, rebasing, inlining, and minifying CSS files
 * [browserify-istanbul](https://github.com/devongovett/browserify-istanbul) - a transform for the istanbul code coverage tool
+* [browserify-markdown](https://github.com/lapwinglabs/browserify-markdown) - compile markdown for the browser
 * [browserify-ng-html2js](https://www.npmjs.org/package/browserify-ng-html2js) - compile angular templates into angular modules. 
 * [browserify-shim](https://github.com/thlorenz/browserify-shim) - make commonJS-incompatible libraries/files browserifyable
 * [browserify-swap](https://github.com/thlorenz/browserify-swap) - swaps out modules according to a config in your package.json selected via an environment variable
