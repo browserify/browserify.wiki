@@ -29,9 +29,9 @@ Mark up code in your issue report. There are 2 primary ways of doing this in Git
 
   You can (and generally should) include a language identifier to enable syntax highlighting, like `js` indicates JavaScript in this example:
 
-    ```js
-    // code here
-    ```
+      ```js
+      // code here
+      ```
   
   If syntax highlighting isn't appropriate you can omit the language identifier:
 
