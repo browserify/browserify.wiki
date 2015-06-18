@@ -103,3 +103,7 @@ ClubHut is cabin allocation SAS. If your company/club/family etc. has one or mor
 ## [BOMtotal](http://www.bomtotal.com)
 
 BOMtotal is a free service that produces a Bill of Materials for any piece of software. We bundle all our client side code with browserify.
+
+## [CodePlayer](http://jcppman.github.io/code-player)
+
+CodePlayer is an interesting webapp that can turn your codes into music. We use browserify to handle everything about modules & builds!
