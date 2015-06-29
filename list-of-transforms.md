@@ -5,6 +5,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [aliasify](https://github.com/benbria/aliasify) - remap require calls at build time.
 * [babelify](https://github.com/babel/babelify) (formerly "6to5ify") - turn ES6+ code into readable vanilla ES5 with source maps
 * [blissify](https://github.com/agilemd/blissify) - compile `.html` files written using [bliss](https://github.com/cstivers78/bliss)
+* [bpb](https://github.com/zenflow/bpb) - browserify transform to safely replace `process.browser` with `true` by working on the Abstract Syntax Tree (AST)
 * [brfs](https://github.com/substack/brfs) - inline `fs.readFileSync()` calls with file contents
 * [browserify-compile-templates](https://github.com/robrichard/browserify-compile-templates) - require `.html` file snippets to precompile [Underscore](https://github.com/jashkenas/underscore) templates.
 * [browserify-cdnjs](https://github.com/dsdenes/browserify-cdnjs) - Browserify transform to require libraries from jsDelivr
