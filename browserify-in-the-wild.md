@@ -1,8 +1,8 @@
 If you're using browserify in the wild, share your experiences here! A short "we use this" or a full writeup is fine.
 
-## [preamble](https://github.com/jeffschwartz/preamble) uses browserify
+## [preamble](https://github.com/jeffschwartz/preamble)
 
-**_Preamble_** is a powerful JavaScript BDD testing framework backed by a powerful assertion engine that your suites interface with through a simple to use but powerful API. Preamble makes the task of authoring tests easy, intuitive and even fun.
+**_Preamble_** is a powerful JavaScript BDD testing framework backed by a powerful assertion engine that your suites interface with through a simple to use but powerful API. Preamble makes the task of authoring tests easy, intuitive and even fun. Built with browserify.
 
 ## [browserling](https://browserling.com)
 
