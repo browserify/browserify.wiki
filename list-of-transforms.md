@@ -46,6 +46,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [gorillaify](https://github.com/unc0/gorillaify) - compile `.gs`([gorillascript](http://ckknight.github.io/gorillascript)) files to javascript automatically
 * [graspify](https://github.com/dfcreative/graspify) - replace code via grasp
 * [hbsfy](https://github.com/epeli/node-hbsfy) - precompile handlebars templates to javascript functions automatically
+* [hintify](https://github.com/ansis/hintify) - applies jshint, respecting .jshintrc and .jshintignore
 * [html-minifyify](https://github.com/kesla/html-minifyify) - Inline calls to [html-minifier](https://github.com/kangax/html-minifier).
 * [html2js](https://github.com/featurist/html2js-browserify) - Turn crummy HTML into beautiful Javascript: `var myHtml = require('./my.html')`.
 * [icsify](https://github.com/maxtaco/icsify) - compile `.iced` IcedCoffeeScript files to javascript automatically
