@@ -42,6 +42,7 @@ Mark up code in your issue report. There are 2 primary ways of doing this in Git
 See the following for more information about formatting messages on GitHub:
 * [Writing on GitHub / Markdown Basics](https://help.github.com/articles/markdown-basics/)
 * [Writing on GitHub / GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/)
+* [Language IDs](https://github.com/jmm/gfm-lang-ids/wiki/GitHub-Flavored-Markdown-(GFM)-language-IDs) for enabling syntax highlighting in GitHub Flavored Markdown (GFM)
 
 ## preview
 Use the preview feature to make sure your post looks good (code formatting, etc.) before submitting.
