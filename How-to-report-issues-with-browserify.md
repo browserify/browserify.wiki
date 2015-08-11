@@ -35,9 +35,9 @@ Mark up code in your issue report. There are 2 primary ways of doing this in Git
   
   If syntax highlighting isn't appropriate you can omit the language identifier:
 
-		```
-		// code here
-		```
+      ```
+      // code here
+      ```
 
 See the following for more information about formatting messages on GitHub:
 * [Writing on GitHub / Markdown Basics](https://help.github.com/articles/markdown-basics/)
