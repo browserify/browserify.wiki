@@ -7,6 +7,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [blissify](https://github.com/agilemd/blissify) - compile `.html` files written using [bliss](https://github.com/cstivers78/bliss)
 * [bpb](https://github.com/zenflow/bpb) - browserify transform to safely replace `process.browser` with `true` by working on the Abstract Syntax Tree (AST)
 * [brfs](https://github.com/substack/brfs) - inline `fs.readFileSync()` calls with file contents
+* [browserify-casesensitiverequire](https://github.com/peteward44/browserify-casesensitiverequire) - Emits warnings if the same file is require()'d using different casing from different files (causing it to build the same file multiple times on Windows, same code would fail on linux)
 * [browserify-compile-templates](https://github.com/robrichard/browserify-compile-templates) - require `.html` file snippets to precompile [Underscore](https://github.com/jashkenas/underscore) templates.
 * [browserify-cdnjs](https://github.com/dsdenes/browserify-cdnjs) - Browserify transform to require libraries from jsDelivr
 * [browserify-css](https://github.com/cheton/browserify-css) - transform for bundling, rebasing, inlining, and minifying CSS files
