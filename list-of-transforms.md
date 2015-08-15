@@ -27,6 +27,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [concatenify](https://github.com/trodrigues/concatenify) - concatenate files into a bundle
 * [configurify](https://github.com/fgnass/configurify) - evaluate dynamic expressions on the server and expose the result as static snapshot
 * [cssify](https://github.com/davidguttman/cssify) - require `.css` files to add styles to the page
+* [cssnextify](https://github.com/cssnext/cssnextify) - require css & [cssnext](http://cssnext.io/) 
 * [csvify](https://npmjs.org/package/node-csvify) - CSV and TSV transformations
 * [deAMDify](https://github.com/jaredhanson/deamdify) - translate AMD modules to Node-style modules automatically
 * [css-modulesify](https://github.com/css-modules/css-modulesify) - locally-scope your css with [CSS Modules](https://github.com/css-modules/css-modules).
