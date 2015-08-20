@@ -23,7 +23,8 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [cocoify](https://github.com/superjoe30/cocoify) - transform for [coco](https://github.com/satyr/coco), unfancy coffeescript
 * [coffee-reactify](https://github.com/jsdf/coffee-reactify) - compile `.coffee` and `.cjsx` files with CJSX (a superset of coffeescript used with the [react](http://facebook.github.io/react/) UI library) to javascript
 * [coffeeify](https://github.com/jnordberg/coffeeify) - compile `.coffee` files to javascript automatically
-* [combynify](https://github.com/chesles/combynify) - precompile [combyne](https://github.com/tbranyen/combyne) templates* [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
+* [combynify](https://github.com/chesles/combynify) - precompile [combyne](https://github.com/tbranyen/combyne) templates
+* [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
 * [concatenify](https://github.com/trodrigues/concatenify) - concatenate files into a bundle
 * [configurify](https://github.com/fgnass/configurify) - evaluate dynamic expressions on the server and expose the result as static snapshot
 * [cssify](https://github.com/davidguttman/cssify) - require `.css` files to add styles to the page
