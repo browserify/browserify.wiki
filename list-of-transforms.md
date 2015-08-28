@@ -40,6 +40,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [envify](https://github.com/hughsk/envify) - Selectively replace Node-style environment variables (`process.env`) with plain strings.
 * [envlocalify](https://github.com/serapath/envlocalify) - Selectively replace Node-style environment variables (`process.env`) with plain strings, but loads them from specified files
 * [es6ify](https://github.com/thlorenz/es6ify) - compile ES6 files to ES5 javascript automatically
+* [eslintify](https://github.com/yaycmyk/eslintify) - applies eslint, respecting .eslintrc and .eslintignore
 * [espowerify](https://github.com/twada/espowerify) - Weave [power-assert](https://github.com/twada/power-assert) feature into test code.
 * [exposify](https://github.com/thlorenz/exposify) expose globals added via a script tag as modules so they can be required (used by [browserify-shim](https://github.com/thlorenz/browserify-shim))
 * [extensify](https://github.com/oliverwoodings/extensify) - require files other than .js without specifying the extension (e.g .jsx files)
