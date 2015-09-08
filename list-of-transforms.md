@@ -15,6 +15,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [browserify-markdown](https://github.com/lapwinglabs/browserify-markdown) - compile markdown for the browser
 * [browserify-ng-html2js](https://www.npmjs.org/package/browserify-ng-html2js) - compile angular templates into angular modules. 
 * [browserify-shim](https://github.com/thlorenz/browserify-shim) - make commonJS-incompatible libraries/files browserifyable
+* [browserify-window-context](https://github.com/vintikzzz/browserify-window-context) - sets Window context to a shimed module
 * [browserify-swap](https://github.com/thlorenz/browserify-swap) - swaps out modules according to a config in your package.json selected via an environment variable
 * [browserify-versionify](https://github.com/webpro/versionify) - Browserify transform to replace placeholder with package version
 * [bulkify](https://github.com/substack/bulkify) - bulk require whole directories into nested objects using globs
