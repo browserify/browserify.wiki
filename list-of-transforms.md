@@ -98,5 +98,5 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [unreachable-branch-transform](https://github.com/zertosh/unreachable-branch-transform) - comments out unreachable code branches in `if` statements, ternaries `?`, and logical operations `||` `&&`
 * [varify](https://github.com/thlorenz/varify) - converts all `const` assignments to `var` assignments.
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
-* [vueify](https://github.com/vuejs/vueify) - transform for single-file Vue components
+* [vueify](https://github.com/vuejs/vueify) - transform for Vue.js components, with scoped CSS and component hot-reloading.
 * [yamlify](https://github.com/dmapper/yamlify) - YAML support for browserify and node.js
