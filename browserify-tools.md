@@ -27,6 +27,9 @@ There are two main ways that people like to recompile browserify bundles automat
 - [refreshify](https://github.com/alexanderGugel/refreshify) is like watchify, but has desktop notifications and live-reload built in
 - [watchify] efficiently re-compile the bundle automatically when you edit files
 
+### Dynamic loader in the browser
+- [browserify-loader2](https://github.com/zengfenfei/browserify-loader) A loader like requirejs to help you load browserify modules without bundling.
+
 ## Compiler Pipeline
 
 These tools fit somewhere into the pipeline of `module-deps | insert-module-globals | browser-pack` that browserify sets up internally or deal with `module-deps` json output or input directly. You can use these tools to build your own browserify more suited to your specific needs.
