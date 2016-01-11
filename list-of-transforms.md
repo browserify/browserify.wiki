@@ -67,6 +67,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [mithrilify](https://github.com/sectore/mithrilify) - converting [Mithril](http://lhorie.github.io/mithril/index.html) view templates based on [msx](https://github.com/insin/msx)
 * [ngify](https://www.npmjs.com/package/ngify) - load HTML files into Angular's $templateCache and eliminate hard Angular dependency in JavaScript files by using annotations.
 * [nunjucksify](https://github.com/rotundasoftware/nunjucksify) - precompile [nunjucks](http://mozilla.github.io/nunjucks/) templates.
+* [package-json-versionify](https://github.com/nolanlawson/package-json-versionify) - `require('./package.json').version` and strip everything else from `package.json`.
 * [partialify](https://github.com/bclinkinbeard/partialify) - `require()`-able HTML, CSS, JSON and (potentially) more
 * [pathmodify](https://github.com/jmm/pathmodify) - Rewrite (alias, map) `require()` calls to avoid `../` and `./` relative paths and still use programmatic transforms. Also dynamically control module exposure. (Actually a plugin, not a transform.)
 * [phantomjsify](https://github.com/twolfson/phantomjsify) - shim out node.js core for [PhantomJS](http://phantomjs.org/)
