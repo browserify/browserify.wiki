@@ -36,6 +36,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [deassertify](https://github.com/node-opcua/deassertify) - comment 'assert' statements out of your production code.
 * [debowerify](https://github.com/eugeneware/debowerify) - use [bower](http://bower.io) client packages more easily with browserify.
 * [decomponentify](https://github.com/eugeneware/decomponentify) - use [component](https://github.com/component/component) client packages seamlessly with browserify.
+* [detabbify](https://www.npmjs.com/package/detabbify) - strip tabs and replace them with spaces
 * [detachkify](https://github.com/adnanh/detachkify) - allow usage of absolute paths in require statements
 * [dustify](https://github.com/alexgorbatchev/dustify) - converts Dust.js templates to JavaScript modules.
 * [envify](https://github.com/hughsk/envify) - Selectively replace Node-style environment variables (`process.env`) with plain strings.
