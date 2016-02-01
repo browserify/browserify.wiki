@@ -64,8 +64,9 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [jstransformify](https://github.com/andreypopp/jstransformify) - apply source to source AST transformations and generate source maps for them
 * [lessify](https://npmjs.org/package/node-lessify) - LESS precompiler and CSS plugin
 * [liveify](https://github.com/quarterto/liveify) - compile livescript files to javascript automatically
-* [modcss](https://github.com/jameswomack/modcss) - turn CSS or Stylus into JSON for React components
 * [mithrilify](https://github.com/sectore/mithrilify) - converting [Mithril](http://lhorie.github.io/mithril/index.html) view templates based on [msx](https://github.com/insin/msx)
+* [modcss](https://github.com/jameswomack/modcss) - turn CSS or Stylus into JSON for React components
+* [modular-css](https://www.npmjs.com/package/modular-css) - Streamlined CSS Modules implementation
 * [ngify](https://www.npmjs.com/package/ngify) - load HTML files into Angular's $templateCache and eliminate hard Angular dependency in JavaScript files by using annotations.
 * [nunjucksify](https://github.com/rotundasoftware/nunjucksify) - precompile [nunjucks](http://mozilla.github.io/nunjucks/) templates.
 * [package-json-versionify](https://github.com/nolanlawson/package-json-versionify) - `require('./package.json').version` and strip everything else from `package.json`.
