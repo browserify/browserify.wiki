@@ -30,9 +30,9 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [configurify](https://github.com/fgnass/configurify) - evaluate dynamic expressions on the server and expose the result as static snapshot
 * [cssify](https://github.com/davidguttman/cssify) - require `.css` files to add styles to the page
 * [cssnextify](https://github.com/cssnext/cssnextify) - require css & [cssnext](http://cssnext.io/) 
+* [css-modulesify](https://github.com/css-modules/css-modulesify) - locally-scope your css with [CSS Modules](https://github.com/css-modules/css-modules).
 * [csvify](https://npmjs.org/package/node-csvify) - CSV and TSV transformations
 * [deAMDify](https://github.com/jaredhanson/deamdify) - translate AMD modules to Node-style modules automatically
-* [css-modulesify](https://github.com/css-modules/css-modulesify) - locally-scope your css with [CSS Modules](https://github.com/css-modules/css-modules).
 * [deassertify](https://github.com/node-opcua/deassertify) - comment 'assert' statements out of your production code.
 * [debowerify](https://github.com/eugeneware/debowerify) - use [bower](http://bower.io) client packages more easily with browserify.
 * [decomponentify](https://github.com/eugeneware/decomponentify) - use [component](https://github.com/component/component) client packages seamlessly with browserify.
