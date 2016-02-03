@@ -51,6 +51,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [glslify](https://github.com/chrisdickinson/glslify) - use npm modules in WebGL GLSL shaders
 * [gorillaify](https://github.com/unc0/gorillaify) - compile `.gs`([gorillascript](http://ckknight.github.io/gorillascript)) files to javascript automatically
 * [graspify](https://github.com/dfcreative/graspify) - replace code via grasp
+* [haribotify](https://github.com/nanila/haribotify) - merges HTML files and require it
 * [hbsfy](https://github.com/epeli/node-hbsfy) - precompile handlebars templates to javascript functions automatically
 * [hintify](https://github.com/ansis/hintify) - applies jshint, respecting .jshintrc and .jshintignore
 * [html-minifyify](https://github.com/kesla/html-minifyify) - Inline calls to [html-minifier](https://github.com/kangax/html-minifier).
@@ -104,4 +105,3 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
 * [vueify](https://github.com/vuejs/vueify) - transform for Vue.js components, with scoped CSS and component hot-reloading.
 * [yamlify](https://github.com/dmapper/yamlify) - YAML support for browserify and node.js
-* [haribotify](https://github.com/nanila/haribotify) - merges HTML files and require it
