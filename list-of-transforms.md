@@ -104,3 +104,4 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [viralify](https://github.com/thlorenz/viralify) - injects browserify transforms into specified dependencies of a package recursively
 * [vueify](https://github.com/vuejs/vueify) - transform for Vue.js components, with scoped CSS and component hot-reloading.
 * [yamlify](https://github.com/dmapper/yamlify) - YAML support for browserify and node.js
+* [haribotify](https://github.com/nanila/haribotify) - merges HTML files and require it
