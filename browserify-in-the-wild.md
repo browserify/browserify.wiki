@@ -111,3 +111,8 @@ BOMtotal is a free service that produces a Bill of Materials for any piece of so
 ## [CodePlayer](http://jcppman.github.io/code-player)
 
 CodePlayer is an interesting webapp that can turn your codes into music. We use browserify to handle everything about modules & builds!
+
+## [nexe](https://github.com/jaredallard)
+
+nexe is a cli tool to create single executable node.js applications used by thousands of people everyday.
+Browserify is an important part of it, allowing the magic to happen!
