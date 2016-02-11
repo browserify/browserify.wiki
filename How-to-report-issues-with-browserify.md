@@ -11,7 +11,7 @@ Create a minimal test case. This should contain the minimal amount of code and i
   1. The version of browserify you're using
   2. The API call or CLI command you're using to invoke browserify.
 
-    For all but the simplest cases, the best way to provide an example is generally to put it in a GitHub repo so that running it only requires `git clone {repo URL}`, `npm install`, and `node somefile.js` or `sh somefile` for a CLI command.
+    For all but the simplest cases, the best way to provide an example is generally to put it in a GitHub repo so that running it only requires `git clone {repo URL}`, `npm install`, and `node somefile.js` or `sh somefile` for a CLI command. If you need help getting started, see [miniminirepro/browserify](https://github.com/miniminirepro/browserify)
 
   You should exclude layers of complexity over browserify, like gulp or grunt code, unless it's necessary to demonstrate the problem (and it still suggests a problem with browserify itself). If you must include that sort of thing, narrow it down to the relevant parts as much as possible. Don't paste a whole `gulpfile` with a bunch of tasks unrelated to the browserify issue.
 
