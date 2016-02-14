@@ -50,6 +50,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [folderify](https://github.com/parroit/folderify) - inline content of a directory imported using [include-folder](https://github.com/parroit/include-folder). Files content is inlined using [brfs](https://github.com/substack/brfs)
 * [glslify](https://github.com/chrisdickinson/glslify) - use npm modules in WebGL GLSL shaders
 * [gorillaify](https://github.com/unc0/gorillaify) - compile `.gs`([gorillascript](http://ckknight.github.io/gorillascript)) files to javascript automatically
+* [gppfy](https://github.com/Softmotions/gppfy) - HTML and JS preprocessor based on [GPP](http://files.nothingisreal.com/software/gpp/gpp.html)
 * [graspify](https://github.com/dfcreative/graspify) - replace code via grasp
 * [haribotify](https://github.com/nanila/haribotify) - merges HTML files and require it
 * [hbsfy](https://github.com/epeli/node-hbsfy) - precompile handlebars templates to javascript functions automatically
