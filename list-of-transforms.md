@@ -14,6 +14,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [browserify-istanbul](https://github.com/devongovett/browserify-istanbul) - a transform for the istanbul code coverage tool
 * [browserify-markdown](https://github.com/lapwinglabs/browserify-markdown) - compile markdown for the browser
 * [browserify-ng-html2js](https://www.npmjs.org/package/browserify-ng-html2js) - compile angular templates into angular modules. 
+* [browserify-postcss](https://github.com/zoubin/browserify-postcss) - PostCSS precompiler and CSS handler. `require` the contents of CSS files as a string and/or automatically inject them into a document at runtime.
 * [browserify-shim](https://github.com/thlorenz/browserify-shim) - make commonJS-incompatible libraries/files browserifyable
 * [browserify-window-context](https://github.com/vintikzzz/browserify-window-context) - sets Window context to a shimmed module
 * [browserify-swap](https://github.com/thlorenz/browserify-swap) - swaps out modules according to a config in your package.json selected via an environment variable
