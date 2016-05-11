@@ -50,6 +50,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [extensify](https://github.com/oliverwoodings/extensify) - require files other than .js without specifying the extension (e.g .jsx files)
 * [falafelify](https://github.com/KenPowers/falafelify) Run your modules through [falafel](https://github.com/substack/node-falafel) while bundling.
 * [folderify](https://github.com/parroit/folderify) - inline content of a directory imported using [include-folder](https://github.com/parroit/include-folder). Files content is inlined using [brfs](https://github.com/substack/brfs)
+* [forgetify](https://github.com/jsonmaur/forgetify) - invalidate files from the Browserify cache
 * [glslify](https://github.com/chrisdickinson/glslify) - use npm modules in WebGL GLSL shaders
 * [gorillaify](https://github.com/unc0/gorillaify) - compile `.gs`([gorillascript](http://ckknight.github.io/gorillascript)) files to javascript automatically
 * [gppfy](https://github.com/Softmotions/gppfy) - HTML and JS preprocessor based on [GPP](http://files.nothingisreal.com/software/gpp/gpp.html)
