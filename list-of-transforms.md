@@ -68,6 +68,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [jstify](https://github.com/zertosh/jstify) - require `.jst`/`.tpl` files to precompile [Underscore](https://github.com/jashkenas/underscore) and [Lo-Dash](https://github.com/lodash/lodash) templates (with [HTML minification](https://github.com/kangax/html-minifier))
 * [jstransformify](https://github.com/andreypopp/jstransformify) - apply source to source AST transformations and generate source maps for them
 * [lessify](https://npmjs.org/package/node-lessify) - LESS precompiler and CSS plugin
+* [licensify](https://github.com/twada/licensify) - prepend license header to your bundle (Actually a plugin, not a transform.)
 * [lispyscriptify](https://github.com/TehShrike/lispyscriptify) - require `.ls` files to import [Lispyscript](http://lispyscript.com/)
 * [liveify](https://github.com/quarterto/liveify) - compile livescript files to javascript automatically
 * [mithrilify](https://github.com/sectore/mithrilify) - converting [Mithril](http://lhorie.github.io/mithril/index.html) view templates based on [msx](https://github.com/insin/msx)
