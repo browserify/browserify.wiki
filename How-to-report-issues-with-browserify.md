@@ -25,7 +25,7 @@ Create a minimal test case. This should contain the minimal amount of code and i
 Mark up code in your issue report. There are 2 primary ways of doing this in GitHub issues:
 
 1. Enclose inline code in backticks (`` ` ``). This is appropriate for things like variable and file names.
-2. Enclose blocks of code in pairs of triple backticks, like:
+2. Enclose blocks of code in pairs of triple backticks.
 
   You can (and generally should) include a language identifier to enable syntax highlighting, like `js` indicates JavaScript in this example:
 
