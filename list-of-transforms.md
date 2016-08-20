@@ -29,6 +29,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [commandify](https://github.com/thlorenz/commandify) - executes a command whenever the bundle is created
 * [concatenify](https://github.com/trodrigues/concatenify) - concatenate files into a bundle
 * [configurify](https://github.com/fgnass/configurify) - evaluate dynamic expressions on the server and expose the result as static snapshot
+* [continuatify](https://github.com/alhimik45/continuatify) - a compiler for JavaScript asynchronous Continuation-Passing Style transformation ([continuation.js](https://github.com/BYVoid/continuation/))
 * [cssify](https://github.com/davidguttman/cssify) - require `.css` files to add styles to the page
 * [cssnextify](https://github.com/cssnext/cssnextify) - require css & [cssnext](http://cssnext.io/) 
 * [css-modulesify](https://github.com/css-modules/css-modulesify) - locally-scope your css with [CSS Modules](https://github.com/css-modules/css-modules).
