@@ -34,6 +34,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [cssnextify](https://github.com/cssnext/cssnextify) - require css & [cssnext](http://cssnext.io/) 
 * [css-modulesify](https://github.com/css-modules/css-modulesify) - locally-scope your css with [CSS Modules](https://github.com/css-modules/css-modules).
 * [csvify](https://npmjs.org/package/node-csvify) - CSV and TSV transformations
+* [dbify](https://github.com/mathisonian/dbify) - inline the results of database queries
 * [deAMDify](https://github.com/jaredhanson/deamdify) - translate AMD modules to Node-style modules automatically
 * [deassertify](https://github.com/node-opcua/deassertify) - comment 'assert' statements out of your production code.
 * [debowerify](https://github.com/eugeneware/debowerify) - use [bower](http://bower.io) client packages more easily with browserify.
