@@ -90,7 +90,6 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [reactify](https://github.com/andreypopp/reactify) - compile JSX (superset of javascript used in [react](http://facebook.github.io/react/) UI library) files to javascript
 * [redirectify](https://github.com/lukehansell-hx/redirectify) - redirect require statements during bundle() if specified override folder is found
 * [require-globify](https://github.com/capaj/require-globify) - require many js files easily with globbing expressions
-* [require-stylify](https://github.com/capaj/require-stylify) - require styles(CSS, LESS, SASS) which are not inlined, but added to head via href, works with sourcemaps
 * [requirish](https://github.com/enricostara/requirish) - tool for avoiding the ../../../ relative paths problem and includes a browserify-transform to rewrites require() for browser
 * [rewireify](https://github.com/i-like-robots/rewireify) - a port of Rewire that adds setter and getter methods to each module so that their behaviour can be modified for better unit testing.
 * [rfileify](https://github.com/ForbesLindesay/rfileify) - inline `rfile(path)` calls with file contents (also supports `ruglify` and any other `rfile` derivatives)
