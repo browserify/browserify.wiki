@@ -101,6 +101,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [stringify](https://github.com/JohnPostlethwait/stringify) - require() text files (templates) inside of your client-side JavaScript files.
 * [stripify](https://github.com/alanshaw/stripify) - strip `console.log` lines from your code
 * [stylify](https://github.com/DamonOehlman/stylify) - for Stylus
+* [sveltify](https://github.com/tehshrike/sveltify) - require [Svelte](https://svelte.technology/) components
 * [svg-reactify](https://github.com/coma/svg-reactify) - transform SVG files into React elements.
 * [sweetify](https://github.com/andreypopp/sweetify) - transform for loading and transforming code with [Sweet.js](http://sweetjs.org/) macros
 * [swigify](https://github.com/bodokaiser/node-swigify) - precompiles `include` and `extends` tags in swig templates
