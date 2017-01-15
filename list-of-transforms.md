@@ -74,6 +74,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [licensify](https://github.com/twada/licensify) - prepend license header to your bundle (Actually a plugin, not a transform.)
 * [lispyscriptify](https://github.com/TehShrike/lispyscriptify) - require `.ls` files to import [Lispyscript](http://lispyscript.com/)
 * [liveify](https://github.com/quarterto/liveify) - compile livescript files to javascript automatically
+* [loaderify](https://github.com/swimmadude66/loaderify) - run operations on the contents of `require()`'d files, based on the filename. Similar to webpack loaders.
 * [mithrilify](https://github.com/sectore/mithrilify) - converting [Mithril](http://lhorie.github.io/mithril/index.html) view templates based on [msx](https://github.com/insin/msx)
 * [mithril-objectify](https://www.npmjs.com/package/mithril-objectify) - optimize [Mithril](http://mithril.js.org) `m(<tag>)` function calls into static objects
 * [modcss](https://github.com/jameswomack/modcss) - turn CSS or Stylus into JSON for React components
