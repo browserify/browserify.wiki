@@ -17,6 +17,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [browserify-package-json](https://www.npmjs.com/package/browserify-package-json) - remove not public values from package.json
 * [browserify-postcss](https://github.com/zoubin/browserify-postcss) - PostCSS precompiler and CSS handler. `require` the contents of CSS files as a string and/or automatically inject them into a document at runtime.
 * [browserify-shim](https://github.com/thlorenz/browserify-shim) - make commonJS-incompatible libraries/files browserifyable
+* [Browserify Substitution Mass Confusion](https://github.com/moll/browserify-substitution-mass-confusion) — Makes the `browser` field in `package.json` work in nested dependencies.
 * [browserify-window-context](https://github.com/vintikzzz/browserify-window-context) - sets Window context to a shimmed module
 * [browserify-swap](https://github.com/thlorenz/browserify-swap) - swaps out modules according to a config in your package.json selected via an environment variable
 * [browserify-versionify](https://github.com/webpro/versionify) - Browserify transform to replace placeholder with package version
