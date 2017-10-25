@@ -98,7 +98,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [rfileify](https://github.com/ForbesLindesay/rfileify) - inline `rfile(path)` calls with file contents (also supports `ruglify` and any other `rfile` derivatives)
 * [rfolderify](https://github.com/quarterto/rfolderify) - turn calls to rfolder into a map of requires of the files in the thing
 * [riotify](https://github.com/jhthorsen/riotify) - pre-compile [Riot.js](https://github.com/muut/riotjs) templates
-* [scssify](https://github.com/chrishoage/scssify) - Sass transform. `require` the contents of Sass files as a string and optionally inject them into a document using a link or style tag.
+* [scssify](https://github.com/cody-greene/scssify) - Sass transform. `require` the contents of Sass files as a string and optionally inject them into a document using a link or style tag. Plus watchify support!
 * [sassify](https://github.com/davidguttman/sassify) - SASS precompiler and CSS handler. `require` the contents of (S)CSS files as a string and/or automatically inject them into a document at runtime by using the option --auto-inject.
 * [shortify](https://github.com/bodokaiser/node-shortify) - rewrites `require('./foo/../baz')` to `require('./../../foo/bar/../baz')` or however defined per options
 * [stringify](https://github.com/JohnPostlethwait/stringify) - require() text files (templates) inside of your client-side JavaScript files.
