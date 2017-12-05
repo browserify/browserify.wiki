@@ -110,7 +110,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [swigify](https://github.com/bodokaiser/node-swigify) - precompiles `include` and `extends` tags in swig templates
 * [transfigurify](https://github.com/thlorenz/transfigurify) - configure which transforms get applied to your package via an environment variable
 * [turn](https://github.com/juliangruber/turn) - minimal modules for a hypothetical es6 with lua's return
-* [typescriptifier](https://github.com/guzart/browserify-typescriptifier) - compile typescript files to javascript
+* [tsify](https://github.com/TypeStrong/tsify) - compile typescript files to javascript
 * [unassertify](https://github.com/twada/unassertify) - remove assertions from code to encourage Design by Contract (DbC)
 * [unflowify](https://github.com/leebyron/unflowify) - remove Flow type annotations
 * [unreachable-branch-transform](https://github.com/zertosh/unreachable-branch-transform) - comments out unreachable code branches in `if` statements, ternaries `?`, and logical operations `||` `&&`
