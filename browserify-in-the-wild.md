@@ -116,3 +116,7 @@ CodePlayer is an interesting webapp that can turn your codes into music. We use 
 
 nexe is a cli tool to create single executable node.js applications used by thousands of people everyday.
 Browserify is an important part of it, allowing the magic to happen!
+
+## [BitMidi](https://bitmidi.com)
+
+Listen to free MIDI songs, download the best MIDI files, and share the best MIDIs on the web.
