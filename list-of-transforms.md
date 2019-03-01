@@ -107,6 +107,7 @@ You should also consult the [packages on npm with the browserify-transform tag](
 * [sveltify](https://github.com/tehshrike/sveltify) - require [Svelte](https://svelte.technology/) components
 * [svg-reactify](https://github.com/coma/svg-reactify) - transform SVG files into React elements.
 * [sweetify](https://github.com/andreypopp/sweetify) - transform for loading and transforming code with [Sweet.js](http://sweetjs.org/) macros
+* [swcify](https://github.com/dy/swcify) - process files with [SWC](https://github.com/swc-project/swc) compiler.
 * [swigify](https://github.com/bodokaiser/node-swigify) - precompiles `include` and `extends` tags in swig templates
 * [transfigurify](https://github.com/thlorenz/transfigurify) - configure which transforms get applied to your package via an environment variable
 * [turn](https://github.com/juliangruber/turn) - minimal modules for a hypothetical es6 with lua's return
