@@ -1,4 +1,4 @@
-If you're using browserify in the wild, share your experiences here! A short "we use this" or a full writeup is fine.
+# * If you're using browserify in the wild, share your experiences here! A short "we use this" or a full writeup is fine.
 
 ## [preamble](https://github.com/jeffschwartz/preamble)
 
